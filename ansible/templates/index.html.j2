@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html><head><title>{{ app_name }}</title></head>
+<body>
+  <h1>{{ app_name }}</h1>
+  <p>Served by <b>{{ inventory_hostname }}</b> ({{ ansible_default_ipv4.address }})</p>
+  <p>OS: {{ ansible_distribution }} {{ ansible_distribution_version }}</p>
+  <p>Managed by Ansible.</p>
+</body></html>
